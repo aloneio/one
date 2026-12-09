@@ -1,0 +1,4 @@
+# ROS 2 / colcon build artifacts
+one_ws/build/
+one_ws/install/
+one_ws/log/
