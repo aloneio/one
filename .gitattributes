@@ -1,0 +1,2 @@
+# Preserve supplier-provided STEP models exactly as supplied.
+hardware/mechanical/parts/supplier_models/*.STEP -diff -merge -text -whitespace
