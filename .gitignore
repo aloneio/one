@@ -4,4 +4,4 @@ one_ws/install/
 one_ws/log/
 
 # SolidWorks temporary lock files
-~$*.SLDPRT
+~$*
