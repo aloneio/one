@@ -7,3 +7,4 @@ hardware/mechanical/parts/supplier_models/STEPs/*.step -diff -merge -text -white
 # Preserve generated manufacturing geometry exactly as exported.
 hardware/mechanical/exports/*.step -diff -merge -text -whitespace
 hardware/mechanical/exports/*.STEP -diff -merge -text -whitespace
+hardware/mechanical/exports/*.3mf -diff -merge -text -whitespace
